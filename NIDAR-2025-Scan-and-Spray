@@ -1,0 +1,189 @@
+# 🛸 NIDAR 2025 – INTELLIGENT SCAN & SPRAY AGRICULTURAL UAV
+
+### MARS | Centre of Excellence
+**MVGR College of Engineering**
+
+PRECISION AGRICULTURE • UAV ENGINEERING • AUTONOMOUS SYSTEMS • INNOVATION
+
+---
+
+## 🌾 PROJECT OVERVIEW
+
+Agriculture plays a vital role in India's economy. However, conventional crop monitoring and pesticide application methods often require significant human effort, time and resources.
+
+To address these challenges, our team developed an intelligent agricultural UAV concept integrating aerial crop scanning and precision spraying technologies as part of **NIDAR 2025 – National Innovation Challenge for Drone Application and Research**.
+
+The project focuses on utilizing UAV technology to identify crop stress, locate affected plants and support targeted agricultural spraying.
+
+Our approach combines mechanical engineering, flight control systems, embedded electronics, avionics and UAV integration.
+
+## 🎯 PROJECT OBJECTIVES
+
+- Develop an agricultural UAV platform.
+- Enable aerial crop monitoring and scanning.
+- Identify stressed crops using aerial imaging.
+- Support geotagging of affected plants.
+- Develop a precision spraying mechanism.
+- Integrate autonomous flight control systems.
+- Optimize mechanical structure and frame design.
+- Improve agricultural efficiency through drone technology.
+
+## 🏆 COMPETITION DETAILS
+
+| Particular | Details |
+|---|---|
+| Competition | NIDAR 2025 |
+| Full Form | National Innovation Challenge for Drone Application and Research |
+| Organizers | Drone Federation India (DFI) and MeitY |
+| Initiative | SwaYaan |
+| Application Area | Precision Agriculture |
+| Project | Scan & Spray Agricultural UAV |
+| Achievement | All India Rank 23 |
+| Additional Recognition | 10th Best Design and 12th Best Business Strategy |
+
+## ⚙️ SYSTEM ARCHITECTURE
+
+The proposed agricultural UAV integrates the following major subsystems:
+
+### 1. Flight Control System
+- Pixhawk Flight Controller
+- PX4 Flight Stack
+- Flight stabilization
+- Navigation and mission management
+
+### 2. Companion Computing
+- Raspberry Pi
+- Processing and system integration
+- Support for intelligent agricultural applications
+
+### 3. Navigation & Avionics
+- GPS Module
+- IMU
+- Digital Compass
+- Telemetry System
+- FPV System
+
+### 4. Agricultural System
+- Aerial crop scanning
+- Crop stress identification concept
+- Geotagging of affected plants
+- Targeted spraying mechanism
+
+## 🔩 MECHANICAL DESIGN & INNOVATION
+
+One of the major engineering contributions was the development and optimization of the UAV frame structure.
+
+### Frame Development
+
+- Dual-frame architecture.
+- Aluminium 6061-T6 construction.
+- Lightweight structural design.
+- Mechanical component integration.
+- Structural optimization.
+- Cost-effective fabrication.
+
+### Mechanical Innovation
+
+The team reported approximately **70% reduction in frame cost** through mechanical design optimization.
+
+## 🔌 HARDWARE COMPONENTS
+
+| Component | Application |
+|---|---|
+| Pixhawk | Flight control |
+| Raspberry Pi | Companion computing |
+| GPS | Positioning and navigation |
+| IMU | Motion sensing |
+| Compass | Heading estimation |
+| Telemetry | Communication |
+| FPV System | Aerial monitoring |
+| Aluminium 6061-T6 | Frame construction |
+| Spraying Mechanism | Agricultural application |
+
+## 🛠️ ENGINEERING CONTRIBUTIONS
+
+The project involved multidisciplinary engineering activities.
+
+### Mechanical Engineering
+- UAV frame design.
+- Structural development.
+- Material selection.
+- Frame optimization.
+- Component mounting and integration.
+
+### Electronics & Avionics
+- Flight controller integration.
+- Sensor integration.
+- GPS and compass integration.
+- Telemetry integration.
+- Hardware troubleshooting.
+
+### Flight Systems
+- PX4 configuration.
+- Flight controller setup.
+- System integration.
+- Pre-flight inspection.
+- Testing and validation.
+
+### Agricultural Technology
+- Aerial crop monitoring concept.
+- Crop stress identification workflow.
+- Precision spraying concept.
+- Agricultural UAV application development.
+
+## 👨‍🔧 TEAM CONTRIBUTIONS
+
+Our development work involved:
+
+- UAV mechanical design.
+- Hardware integration.
+- Flight controller configuration.
+- Avionics integration.
+- System testing.
+- Technical documentation.
+- Engineering optimization.
+
+## 📊 ACHIEVEMENTS
+
+| Achievement | Recognition |
+|---|---|
+| National Competition | NIDAR 2025 |
+| Overall Rank | AIR 23 |
+| Design Recognition | 10th Best Design |
+| Business Strategy Recognition | 12th Best Business Strategy |
+| Mechanical Innovation | Approximately 70% reported frame-cost reduction |
+
+## 📸 PROJECT GALLERY
+
+Project photographs, UAV assembly images, frame designs, electronics integration and competition photographs will be added here.
+
+## 🔬 FUTURE DEVELOPMENT
+
+Potential development areas include:
+
+- Advanced crop stress detection.
+- Computer vision integration.
+- Improved autonomous mission planning.
+- Enhanced spraying accuracy.
+- Improved UAV structural efficiency.
+- Agricultural data analysis.
+- Advanced precision agriculture applications.
+
+## 🤝 COLLABORATION
+
+This project represents our commitment to practical engineering, agricultural innovation and UAV technology development.
+
+We welcome students, researchers, developers and technology enthusiasts interested in collaborating on agricultural drones and autonomous aerial systems.
+
+---
+
+## 📍 DEVELOPED AT
+
+**MARS – Centre of Excellence**
+
+MVGR College of Engineering  
+Vizianagaram, Andhra Pradesh, India.
+
+### 🚀 ENGINEERING INNOVATION FOR SMARTER AGRICULTURE
+
+**DESIGN • DEVELOP • INTEGRATE • TEST • INNOVATE**
